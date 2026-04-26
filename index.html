@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STRATEGENCE — AI-Powered Market Research for Insights Teams</title>
+  <meta name="description" content="STRATEGENCE helps market research, insights, and innovation teams integrate AI into their workflow — without sacrificing rigor or data quality." />
+
+  <!-- Fonts -->
+  <link href="https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,700,800,900&f[]=satoshi@300,400,500,700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAV
+  ═══════════════════════════════════════════ -->
+  <header class="nav" id="nav">
+    <div class="nav-inner">
+      <!-- Logo -->
+      <a href="#" class="nav-logo" aria-label="STRATEGENCE home">
+        <svg width="160" height="32" viewBox="0 0 160 32" fill="none" aria-hidden="true">
+          <!-- S mark -->
+          <path d="M8 8 C8 5.8 9.8 4 12 4 L20 4 C22.2 4 24 5.8 24 8 C24 10.2 22.2 12 20 12 L12 12 C9.8 12 8 13.8 8 16 C8 18.2 9.8 20 12 20 L20 20 C22.2 20 24 21.8 24 24 C24 26.2 22.2 28 20 28 L12 28 C9.8 28 8 26.2 8 24"
+            stroke="url(#logo-grad)" stroke-width="2.5" stroke-linecap="round"/>
+          <defs>
+            <linearGradient id="logo-grad" x1="8" y1="4" x2="24" y2="28" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#3179AF"/>
+              <stop offset="100%" stop-color="#8CBCDB"/>
+            </linearGradient>
+          </defs>
+        </svg>
+        <span class="nav-logo-text">STRATEGENCE</span>
+      </a>
+
+      <!-- Nav links -->
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#solutions">Solutions</a>
+        <a href="#services">Services</a>
+        <a href="#insights">Insights</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#cta" class="btn btn-primary btn-sm">Book a Call</a>
+        <button class="nav-mobile-toggle" aria-label="Toggle menu" id="mobileToggle">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         HERO
+    ═══════════════════════════════════════════ -->
+    <div class="hero-wrapper">
+    <section class="hero" id="hero">
+      <div class="hero-grid-overlay" aria-hidden="true"></div>
+      <div class="hero-orbs" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+      </div>
+
+      <div class="hero-inner">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>AI Integration for Insights Teams</span>
+        </div>
+
+        <h1 class="hero-headline">
+          Your Research Team's<br/>
+          <span class="gradient-text">AI Advantage</span><br/>
+          Starts Here
+        </h1>
+
+        <p class="hero-sub">
+          Markets are moving faster than your research model can handle. AI noise, degrading panels, and shrinking budgets are breaking legacy insights programs. STRATEGENCE integrates AI directly into your workflow — without sacrificing rigor, quality, or human judgment.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#solutions" class="btn btn-primary">See How It Works</a>
+          <a href="#cta" class="btn btn-ghost-dark">Get the Free Guide →</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-value">30–40%</span>
+            <span class="stat-label">Cost Savings — Guaranteed</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-value">100+</span>
+            <span class="stat-label">Years Combined Expertise</span>
+          </div>
+          <div class="stat-divider" aria-hidden="true"></div>
+          <div class="stat">
+            <span class="stat-value">10×</span>
+            <span class="stat-label">Faster Qualitative Research</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero visual: animated data viz representation -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="signal-grid">
+          <div class="signal-card signal-card--active">
+            <div class="signal-label">Data Quality Score</div>
+            <div class="signal-value">98.4<span>%</span></div>
+            <div class="signal-bar"><div class="signal-fill" style="width:98.4%"></div></div>
+          </div>
+          <div class="signal-card">
+            <div class="signal-label">AI Confidence</div>
+            <div class="signal-value">94.1<span>%</span></div>
+            <div class="signal-bar"><div class="signal-fill" style="width:94.1%"></div></div>
+          </div>
+          <div class="signal-card">
+            <div class="signal-label">Fraud Detection</div>
+            <div class="signal-value">99.7<span>%</span></div>
+            <div class="signal-bar"><div class="signal-fill" style="width:99.7%"></div></div>
+          </div>
+          <div class="signal-card signal-card--pulse">
+            <div class="signal-label">Insights Generated</div>
+            <div class="signal-value">2,847</div>
+            <div class="signal-tag">Live ●</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wave transition: dark hero → light sections -->
+    <div class="hero-wave" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 72" preserveAspectRatio="none">
+        <path d="M0,0 C240,72 480,72 720,36 C960,0 1200,0 1440,36 L1440,72 L0,72 Z" fill="#FFFFFF"/>
+      </svg>
+    </div>
+    </div><!-- /.hero-wrapper -->
+
+    <!-- ═══════════════════════════════════════════
+         PROBLEM STATEMENT
+    ═══════════════════════════════════════════ -->
+    <section class="section problem-section" id="problem">
+      <div class="container">
+        <div class="section-label">THE CHALLENGE</div>
+        <h2 class="section-title">Your Insights Program is Under Pressure</h2>
+        <p class="section-sub">Insights and innovation teams face a perfect storm. The tools are changing faster than the team can adapt.</p>
+
+        <div class="problem-grid">
+          <div class="problem-card reveal">
+            <div class="problem-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 9v4m0 4h.01M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/></svg>
+            </div>
+            <h3>AI Noise & Data Contamination</h3>
+            <p>AI-generated respondents and bot fraud are silently poisoning your panels. Traditional quality checks weren't built for this era.</p>
+          </div>
+          <div class="problem-card reveal">
+            <div class="problem-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3>Research Cycles Are Too Slow</h3>
+            <p>By the time insights reach stakeholders, the market has moved. Your team needs qualitative and quantitative speed without cutting corners.</p>
+          </div>
+          <div class="problem-card reveal">
+            <div class="problem-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19v-6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2zm0 0V9a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v10m-6 0a2 2 0 0 0 2 2h2a2 2 0 0 0 2-2m0 0V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v14a2 2 0 0 0-2 2h-2a2 2 0 0 0-2-2z"/></svg>
+            </div>
+            <h3>Descriptive, Not Predictive</h3>
+            <p>Reporting what happened is no longer enough. Stakeholders need predictive intelligence — and they're asking why your team can't provide it.</p>
+          </div>
+          <div class="problem-card reveal">
+            <div class="problem-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>AI Expertise Gap</h3>
+            <p>Your team knows research. But integrating AI models, synthetic respondents, and RAG systems requires a skillset that takes years to build.</p>
+          </div>
+          <div class="problem-card reveal">
+            <div class="problem-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3>Insights Silos</h3>
+            <p>Research findings live in decks and reports — disconnected from business decisions, innovation pipelines, and brand strategy.</p>
+          </div>
+          <div class="problem-card reveal">
+            <div class="problem-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 1 0 0 7h5a3.5 3.5 0 1 1 0 7H6"/></svg>
+            </div>
+            <h3>Budget Pressure</h3>
+            <p>Do more with less — but without sacrificing quality. Traditional research firms charge a premium for speed and rigor. There's a better way.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SOLUTION — THE SYSTEM
+    ═══════════════════════════════════════════ -->
+    <section class="section solution-section" id="solutions">
+      <div class="container">
+        <div class="section-label">THE SOLUTION</div>
+        <h2 class="section-title">One Integrated AI Research System</h2>
+        <p class="section-sub">Three proprietary platforms. One cohesive workflow. Built by market researchers, for market researchers.</p>
+
+        <div class="system-diagram">
+          <!-- PANELYTICS -->
+          <div class="system-node reveal">
+            <div class="system-node-header">
+              <div class="system-icon system-icon--teal">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div class="system-node-label">PANELYTICS<sup>®</sup></div>
+            </div>
+            <h3>Superior Data Quality</h3>
+            <p>AI-powered fraud detection, digital monitoring, and domain heuristics that guarantee clean, representative respondent data — before analysis even begins.</p>
+            <ul class="system-features">
+              <li>Bot & fraud detection</li>
+              <li>AI-generated respondent filtering</li>
+              <li>Strategic sample blending</li>
+              <li>Real-time quality scoring</li>
+            </ul>
+          </div>
+
+          <!-- Arrow -->
+          <div class="system-arrow" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M8 20h24M24 12l8 8-8 8" stroke="url(#arr-grad)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="arr-grad" x1="8" y1="20" x2="32" y2="20"><stop stop-color="#3179AF"/><stop offset="1" stop-color="#8CBCDB"/></linearGradient></defs></svg>
+          </div>
+
+          <!-- MAIRA -->
+          <div class="system-node reveal">
+            <div class="system-node-header">
+              <div class="system-icon system-icon--purple">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/><path d="M18 8c1.1 0 2 .9 2 2s-.9 2-2 2"/></svg>
+              </div>
+              <div class="system-node-label">MAIRA<sup>®</sup></div>
+            </div>
+            <h3>AI-Powered Qualitative Research</h3>
+            <p>Synthetic personas + human validation delivers fast, rigorous qualitative insights. Run focus groups and IDIs at a fraction of the cost and time.</p>
+            <ul class="system-features">
+              <li>Synthetic persona generation</li>
+              <li>RAG-powered domain knowledge</li>
+              <li>Human-in-the-loop validation</li>
+              <li>80/20 AI-human efficiency model</li>
+            </ul>
+          </div>
+
+          <!-- Arrow -->
+          <div class="system-arrow" aria-hidden="true">
+            <svg width="40" height="40" viewBox="0 0 40 40" fill="none"><path d="M8 20h24M24 12l8 8-8 8" stroke="url(#arr-grad2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><defs><linearGradient id="arr-grad2" x1="8" y1="20" x2="32" y2="20"><stop stop-color="#8CBCDB"/><stop offset="1" stop-color="#3179AF"/></linearGradient></defs></svg>
+          </div>
+
+          <!-- MAI-A -->
+          <div class="system-node reveal">
+            <div class="system-node-header">
+              <div class="system-icon system-icon--blue">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+              </div>
+              <div class="system-node-label">MAI-A<sup>®</sup></div>
+            </div>
+            <h3>Proprietary AI Insights Agents</h3>
+            <p>10 specialized research agents that handle everything from strategic problem framing and competitive assessment to opportunity sizing and brand strategy development.</p>
+            <ul class="system-features">
+              <li>Strategic problem framing</li>
+              <li>Competitive brand assessment</li>
+              <li>Audience & persona exploration</li>
+              <li>Market forecasting & opportunity sizing</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Outcome bar -->
+        <div class="outcome-bar reveal">
+          <div class="outcome-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Integrates into your existing research workflow</span>
+          </div>
+          <div class="outcome-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>No disruption to your team's methodology</span>
+          </div>
+          <div class="outcome-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>Faster decisions with higher confidence</span>
+          </div>
+          <div class="outcome-item">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            <span>30–40% cost savings, guaranteed</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SERVICES GRID
+    ═══════════════════════════════════════════ -->
+    <section class="section services-section" id="services">
+      <div class="container">
+        <div class="section-label">SERVICES</div>
+        <h2 class="section-title">How We Work With Your Team</h2>
+        <p class="section-sub">Flexible engagement models built around how modern insights teams actually operate.</p>
+
+        <div class="services-grid">
+          <div class="service-card service-card--featured reveal">
+            <div class="service-tag">Most Popular</div>
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+            </div>
+            <h3>AI Workflow Integration</h3>
+            <p>We audit your current research process and embed AI at each stage — from study design to synthesis — without disrupting your team's existing methods or tools.</p>
+            <a href="#cta" class="service-link">Get Started →</a>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3>Full-Service Market Research</h3>
+            <p>End-to-end research — from problem definition and study design through data collection, analysis, and strategic activation. B2B and B2C, global or domestic.</p>
+            <a href="#cta" class="service-link">Learn More →</a>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </div>
+            <h3>MAIRA Qualitative Research</h3>
+            <p>AI-powered focus groups and in-depth interviews using synthetic personas validated by human researchers. Results in days, not weeks.</p>
+            <a href="#cta" class="service-link">Meet MAIRA →</a>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3>Expert-as-a-Service (EaaS)</h3>
+            <p>On-demand access to data scientists, AI specialists, survey programmers, and research consultants. Flex capacity without the headcount cost.</p>
+            <a href="#cta" class="service-link">View Experts →</a>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            </div>
+            <h3>Research Subscriptions</h3>
+            <p>Predictable pricing, scalable programs. Standard, Plus, and Enterprise tiers with flat-rate and per-unit options that flex with your business needs.</p>
+            <a href="#cta" class="service-link">See Plans →</a>
+          </div>
+
+          <div class="service-card reveal">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <h3>AI-Driven Analytics</h3>
+            <p>Transform raw data into predictive intelligence. Text Science, Driver Pathways, Bayesian segmentation, and brand tracking — powered by MAI-A.</p>
+            <a href="#cta" class="service-link">Explore Analytics →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         SOCIAL PROOF
+    ═══════════════════════════════════════════ -->
+    <section class="section proof-section">
+      <div class="container">
+        <div class="proof-grid">
+          <div class="proof-testimonial reveal">
+            <div class="quote-mark" aria-hidden="true">"</div>
+            <blockquote>
+              We approached STRATEGENCE about a challenging business problem. It was definitely the right decision. The team took the time to understand our objectives — and delivered exactly what we needed. Not only was the solution creative, it was also rigorous and scalable.
+            </blockquote>
+            <div class="proof-attribution">
+              <div class="proof-avatar" aria-hidden="true">PM</div>
+              <div>
+                <div class="proof-name">Program Manager</div>
+                <div class="proof-company">LexisNexis</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="proof-stats reveal">
+            <div class="section-label">PROVEN IMPACT</div>
+            <h2 class="proof-headline">Trusted by Leading<br/>Insights Teams</h2>
+            <div class="proof-numbers">
+              <div class="proof-number-item">
+                <span class="proof-big">30–40%</span>
+                <span class="proof-desc">Average cost reduction vs. traditional research firms</span>
+              </div>
+              <div class="proof-number-item">
+                <span class="proof-big">10×</span>
+                <span class="proof-desc">Faster qualitative research delivery with MAIRA</span>
+              </div>
+              <div class="proof-number-item">
+                <span class="proof-big">99.7%</span>
+                <span class="proof-desc">Fraud detection accuracy via PANELYTICS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Industry bar -->
+        <div class="industry-bar reveal">
+          <div class="industry-label">Industries Served</div>
+          <div class="industry-list">
+            <span class="industry-tag">CPG & Retail</span>
+            <span class="industry-tag">Financial Services</span>
+            <span class="industry-tag">Healthcare</span>
+            <span class="industry-tag">Technology</span>
+            <span class="industry-tag">B2B Enterprise</span>
+            <span class="industry-tag">Media & Entertainment</span>
+            <span class="industry-tag">Legal & Professional Services</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════
+         BLOG / INSIGHTS
+    ═══════════════════════════════════════════ -->
+    <section class="section insights-section" id="insights">
+      <div class="container">
+        <div class="section-label">INSIGHTS</div>
+        <h2 class="section-title">From the Intelligence Lab</h2>
+        <p class="section-sub">Practical thinking on AI, data quality, and the future of market research.</p>
+
+        <div class="insights-grid">
+          <a href="https://www.strategence-us.com/post/when-generalizability-breaks-understanding-data-quality-in-market-research" target="_blank" rel="noopener" class="insight-card insight-card--featured reveal">
+            <div class="insight-tag">Data Quality</div>
+            <h3>When Generalizability Breaks: Understanding Data Quality in Market Research</h3>
+            <p>How panel degradation and AI-generated responses are silently eroding the validity of your research findings — and what to do about it.</p>
+            <div class="insight-meta">
+              <span>April 2026</span>
+              <span class="insight-read">Read Article →</span>
+            </div>
+          </a>
+
+          <a href="https://www.strategence-us.com/post/4d-embedded-intelligence-from-market-research-projects-to-decision-systems" target="_blank" rel="noopener" class="insight-card reveal">
+            <div class="insight-tag">AI Strategy</div>
+            <h3>4D Embedded Intelligence: From Research Projects to Decision Systems</h3>
+            <p>Moving beyond one-off studies to building living intelligence systems that feed directly into business decisions.</p>
+            <div class="insight-meta">
+              <span>March 2026</span>
+              <span class="insight-read">Read →</span>
+            </div>
+          </a>
+
+          <a href="https://www.strategence-us.com/post/what-s-all-the-buzz-about-rag-in-market-research" target="_blank" rel="noopener" class="insight-card reveal">
+            <div class="insight-tag">RAG & AI</div>
+            <h3>What's All the Buzz About RAG in Market Research?</h3>
+            <p>Vector RAG, Graph RAG, Hybrid RAG — how retrieval-augmented generation is changing how insights teams generate and validate findings.</p>
+            <div class="insight-meta">
+              <span>February 2026</span>
+              <span class="insight-read">Read →</span>
+            </div>
+          </a>
+        </div>
+
+        <div class="insights-cta">
+          <a href="https://www.strategence-us.com/blog" target="_blank" rel="noopener" class="btn btn-outline-light">View All Articles</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wave transition: light → dark CTA -->
+    <div class="cta-wave" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 72" preserveAspectRatio="none">
+        <path d="M0,72 C240,0 480,0 720,36 C960,72 1200,72 1440,36 L1440,0 L0,0 Z" fill="#07213B"/>
+      </svg>
+    </div>
+
+    <!-- ═══════════════════════════════════════════
+         CTA SECTION
+    ═══════════════════════════════════════════ -->
+    <section class="section cta-section" id="cta">
+      <div class="cta-orbs" aria-hidden="true">
+        <div class="cta-orb cta-orb-1"></div>
+        <div class="cta-orb cta-orb-2"></div>
+      </div>
+      <div class="container">
+        <div class="cta-inner reveal">
+          <div class="cta-badge">Free Resource</div>
+          <h2 class="cta-headline">Future-Proof Your<br/>Insights Program</h2>
+          <p class="cta-sub">Download our guide: <em>10 Principles for Building a Research Program That Stays Credible, Flexible, and Useful as AI Evolves.</em> Used by insights leaders at Fortune 500 companies.</p>
+          <div class="cta-form">
+            <input type="email" placeholder="your@company.com" class="cta-input" aria-label="Email address" />
+            <button type="submit" class="btn btn-primary">Get the Guide</button>
+          </div>
+          <p class="cta-fine">Or <a href="tel:+16097509271">call us directly: 609-750-9271</a></p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+              <path d="M8 8 C8 5.8 9.8 4 12 4 L20 4 C22.2 4 24 5.8 24 8 C24 10.2 22.2 12 20 12 L12 12 C9.8 12 8 13.8 8 16 C8 18.2 9.8 20 12 20 L20 20 C22.2 20 24 21.8 24 24 C24 26.2 22.2 28 20 28 L12 28 C9.8 28 8 26.2 8 24"
+                stroke="url(#footer-grad)" stroke-width="2.5" stroke-linecap="round"/>
+              <defs><linearGradient id="footer-grad" x1="8" y1="4" x2="24" y2="28"><stop stop-color="#3179AF"/><stop offset="1" stop-color="#8CBCDB"/></linearGradient></defs>
+            </svg>
+            <span>STRATEGENCE</span>
+          </div>
+          <p class="footer-tagline">AI-Powered Market Research<br/>for Insights & Innovation Teams</p>
+        </div>
+
+        <div class="footer-links-group">
+          <div class="footer-col">
+            <div class="footer-col-title">Services</div>
+            <a href="#">AI Workflow Integration</a>
+            <a href="#">Full-Service Research</a>
+            <a href="#">MAIRA Qualitative</a>
+            <a href="#">Expert-as-a-Service</a>
+            <a href="#">Subscriptions</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Platform</div>
+            <a href="#">PANELYTICS®</a>
+            <a href="#">MAIRA®</a>
+            <a href="#">MAI-A®</a>
+            <a href="#">AI-Driven Insights</a>
+          </div>
+          <div class="footer-col">
+            <div class="footer-col-title">Company</div>
+            <a href="#">About the Team</a>
+            <a href="#">Portfolio</a>
+            <a href="#">Blog</a>
+            <a href="#">Contact</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 STRATEGENCE. All rights reserved. Lawrence Township, NJ.</p>
+        <div class="footer-legal">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
